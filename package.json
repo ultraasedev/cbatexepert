@@ -35,7 +35,7 @@
     "lucide-react": "^0.452.0",
     "mongodb": "^6.9.0",
     "mongoose": "^8.7.2",
-    "next": "^14.2.15",
+    "next": "14.2.35",
     "pdf-lib": "^1.17.1",
     "pdfkit": "^0.15.0",
     "postcss": "^8.4.47",
